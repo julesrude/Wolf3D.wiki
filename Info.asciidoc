@@ -1,3 +1,15 @@
 ### Ray-Casting Tutorial
 
 https://permadi.com/1996/05/ray-casting-tutorial-table-of-contents/[Ray-Casting Tutorial For Game Development And Other Purposes by F. Permadi]
+
+### A LOT of useful links for graphic projects
+
+https://github.com/qst0/ft_libgfx
+
+
+### for Doom
+
+## Binary Space Partitions
+https://www.youtube.com/watch?v=yTRzfKh4Tg0
+3D Rendering with Binary Space Partitions
+
