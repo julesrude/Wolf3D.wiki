@@ -9,7 +9,7 @@ https://github.com/qst0/ft_libgfx
 
 ### for Doom
 
-## Binary Space Partitions
+Binary Space Partitions
 https://www.youtube.com/watch?v=yTRzfKh4Tg0
 3D Rendering with Binary Space Partitions
 
